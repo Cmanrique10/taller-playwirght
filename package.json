@@ -1,0 +1,23 @@
+{
+  "name": "taller-playwirght",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Cmanrique10/taller-playwirght.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Cmanrique10/taller-playwirght/issues"
+  },
+  "homepage": "https://github.com/Cmanrique10/taller-playwirght#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.54.1",
+    "@types/node": "^24.1.0"
+  }
+}
